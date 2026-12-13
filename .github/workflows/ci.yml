@@ -20,3 +20,6 @@ jobs:
 
       - name: Compile Java
         run: javac HelloServer.java
+
+      - name: Build Docker image
+        run: docker build -t hello-java .
